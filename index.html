@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0px;
+            background: linear-gradient(to bottom right, rgb(108, 18, 200), rgb(250, 103, 6));
+
+        }
+
+        .continer {
+            box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.208);
+            margin: 200px auto;
+            border-radius: 8px;
+            width: 300px;
+            background-color: rgba(28, 28, 28, 255);
+            padding: 10px;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+
+        input {
+            padding: 8px;
+            background-color: rgb(42, 42, 42);
+            width: 90%;
+            border-radius: 8px;
+            outline: none;
+            color: white;
+            margin-bottom: 15px;
+            /* background:
+                linear-gradient( rgb(42, 42, 42)) padding-box,
+                linear-gradient(90deg, red, yellow) border-box; */
+            border: 1px solid rgba(255, 132, 0, 0.994);
+        }
+
+        .output {
+            padding: 5px;
+            padding-top: 5px;
+            background-color: rgb(42, 42, 42);
+            width: 245px;
+            height: 30px;
+            border-radius: 8px;
+            margin: auto;
+            border: none;
+            margin-bottom: 15px;
+            outline: none;
+        }
+
+
+        .button {
+            width: 170px;
+            color: black;
+            border: none;
+            outline: none;
+        }
+
+        p {
+            color: rgb(255, 187, 0);
+        }
+
+        h2 {
+            background: -webkit-linear-gradient(bottom left, rgb(255, 30, 0), yellow);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .button {
+            background: -webkit-linear-gradient(bottom left, rgb(255, 55, 0), yellow);
+            /* -webkit-background-clip: text; */
+            /* -webkit-text-fill-color: transparent; */
+        }
+    </style>
+</head>
+
+<body id="body">
+    <div class="continer">
+        <h2>Factorial Calculator</h2>
+        <p><b>Enter a number:</b></p>
+        <form action="" id="form">
+            <input type="number" name="enter-number" id="enter-number">
+            <input type="submit" value="Calculate Factorial" class="button" id="button">
+        </form>
+        <div class="output"></div>
+    </div>
+    </div>
+    <script type="module" src="mini.js"></script>
+    <script>
+    //     import { factorial } from "./mathModule.js";
+
+    //     function mul(event) {
+    //         event.preventDefault()
+
+    //         const num = parseFloat(document.getElementById("enter-number").value);
+    //         const output = document.getElementById("output").value
+    //         //   let output = factorial(num);
+    //         //   alert();
+    //         if (num.trim() === "") {
+    //             alert()
+    //         }
+    //     }
+    //     const from = document.getElementById("form");
+    //     from.addEventListener("submit", mul)
+
+
+    // </script>
+</body>
+
+</html>
