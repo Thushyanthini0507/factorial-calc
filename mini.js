@@ -1,22 +1,23 @@
 import { factorial } from "./mathModule.js";
 
-function mul() {
-  // event.preventDefault();
+function displayOutput(event) {
+  event.preventDefault();
 
-  const num = parseFloat(document.getElementById("enter-number").value.trim());
+  const num = document.getElementById("enter-number").value;
   const output = document.getElementById("output");
-  //   let output = factorial(num);
-  //   alert();
+  let result = factorial(parseFloat(num));
+
   if (num === "") {
-    output.innerText = "enter the value";
+    output.innerText = "enter a value";
     output.style.color = "red";
-  } else if (num < 0) {
-    output.innerText = "invalid input";
+  } else if (isNaN(num) || num < 0) {
+    output.innerText = "invalid number";
     output.style.color = "red";
   } else {
-    output.innerText = "${output}";
+    output.innerText = result;
+    output.style.color = "green";
   }
 }
 
-const from = document.getElementById("button");
-from.addEventListener("submit", mul);
+const form = document.getElementById("form");
+form.addEventListener("submit", displayOutput);
